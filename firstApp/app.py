@@ -1,4 +1,4 @@
-from flask import Flask, request
+from flask import Flask, request, make_response
 
 app = Flask(__name__)
 
@@ -9,12 +9,19 @@ def index():
 
 @app.route('/hello', methods=['GET', 'POST'])
 def hello():
-    if request.method == 'GET':
-        return 'You made a GET request\n', 200 # status code
-    elif request.method == 'POST':
-        return 'You made a POST request\n'
-    else:
-        return "You will never see this message"
+
+    response = make_response('Hello World')
+    response.status_code = 202
+    response.headers['content-type'] = 'application/octet-stream'
+
+    # if request.method == 'GET':
+    #     return 'You made a GET request\n', 200 # status code
+    # elif request.method == 'POST':
+    #     return 'You made a POST request\n'
+    # else:
+    #     return "You will never see this message"
+    
+    return response
     
 
 @app.route('/greet/<name>')
