@@ -1,3 +1,4 @@
+import pandas as pd
 from flask import Flask, request, render_template, redirect, url_for
 
 app = Flask(__name__, template_folder='templates')
@@ -17,6 +18,19 @@ def index():
             return 'Failure'
         
         # return ""
+
+@app.route('/file_upload', methods=['POST'])
+def file_upload():
+    file = request.files('file')
+
+    if file.content_type == 'text/plain':
+        return file.read().decode()
+    elif file.content_type == 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' or file.content_type == 'application/vnd.ms.excel':
+        df = pd.read_excel(file)
+        return df.to_html()
+
+    return ""
+
 
 
 if __name__ == "__main__":
