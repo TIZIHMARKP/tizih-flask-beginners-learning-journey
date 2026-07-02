@@ -12,6 +12,10 @@ def index():
     return render_template('index.html', myValue = myValue, myResult = myResult, myList = myList)
 
 
+@app.route('/other')
+def other():
+    return render_template('other.html')
+
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
