@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask, request
 
 app = Flask(__name__)
 
@@ -18,6 +18,12 @@ def greet(name):
 @app.route('/add/<int:number1>/<int:number2>')
 def add(number1, number2):
     return f'{number1} + {number2} = {number1 + number2}'
+
+
+@app.route('/handle_url_params')
+def handle_params():
+    return str(request.args)
+
 
 
 if __name__ == "__main__":
