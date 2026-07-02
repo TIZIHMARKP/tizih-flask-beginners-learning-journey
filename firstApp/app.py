@@ -14,8 +14,12 @@ def index():
 
 @app.route('/other')
 def other():
-    return render_template('other.html')
+    some_text = "Hello World"
+    return render_template('other.html', some_text = some_text)
 
+@app.template_filter('reverse_string')
+def reverse_string(s):
+    return s[::-1]
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
