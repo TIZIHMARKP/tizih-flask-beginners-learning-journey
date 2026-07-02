@@ -1,11 +1,16 @@
-from flask import Flask, request, make_response
+from flask import Flask, render_template
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder='templates')
 
 
 @app.route('/')
 def index():
-    return "<h1>Hello Tizih</h1>"
+    myValue = 'Backend Dev'
+    myResult = 10 + 20
+    myList = [10, 20, 30, 40]
+
+    return render_template('index.html', myValue = myValue, myResult = myResult, myList = myList)
+
 
 
 if __name__ == "__main__":
