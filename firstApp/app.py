@@ -7,9 +7,15 @@ app = Flask(__name__)
 def index():
     return "<h1>Hello Tizih</h1>"
 
-@app.route('/hello')
+@app.route('/hello', methods=['GET', 'POST'])
 def hello():
-    return "Hello World"
+    if request.method == 'GET':
+        return 'You made a GET request\n', 200 # status code
+    elif request.method == 'POST':
+        return 'You made a POST request\n'
+    else:
+        return "You will never see this message"
+    
 
 @app.route('/greet/<name>')
 def greet(name):
