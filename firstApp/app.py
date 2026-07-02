@@ -17,9 +17,14 @@ def other():
     some_text = "Hello World"
     return render_template('other.html', some_text = some_text)
 
+# ======  Defining custome filters  =====
 @app.template_filter('reverse_string')
 def reverse_string(s):
     return s[::-1]
+
+@app.template_filter('repeat')
+def repeat(s, times=2):
+    return s * times
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)

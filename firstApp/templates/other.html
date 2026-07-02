@@ -10,6 +10,14 @@
     <p>{{ some_text|title }}</p>
     <p>{{ some_text|replace('l', 'L') }}</p>
 
+    <!-- Defining your own custom filters -->
+    <p>{{ some_text|reverse_string }}</p>
+    <p>{{ some_text|repeat }}</p>
+    <p>{{ some_text|repeat(5) }}</p>
+
+
+
+
 {% endblock %}
 
 
