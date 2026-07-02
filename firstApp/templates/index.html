@@ -17,6 +17,18 @@
         <input type="submit" value="Upload File">
     </form>
 
+    <h1>Convert to CSV</h1>
+    <form action="POST" action="{{ url_for('convert_csv') }}" enctype="multipart/form-data">
+        <input type="file" name="file" accept="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, application/vnd.es-excel", required="required">
+        <input type="submit" value="Upload File">
+    </form>
+
+    <h1>Convert to CSV Two</h1>
+    <form action="POST" action="{{ url_for('convert_csv_two') }}" enctype="multipart/form-data">
+        <input type="file" name="file" accept="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, application/vnd.es-excel", required="required">
+        <input type="submit" value="Upload File">
+    </form>
+
 {% endblock %}
 
 

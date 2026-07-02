@@ -1,5 +1,7 @@
+import os
+import uuid
 import pandas as pd
-from flask import Flask, request, render_template, redirect, url_for
+from flask import Flask, request, render_template, Response, send_from_directory
 
 app = Flask(__name__, template_folder='templates')
 
@@ -29,7 +31,40 @@ def file_upload():
         df = pd.read_excel(file)
         return df.to_html()
 
-    return ""
+    # return ""
+
+@app.route('/convert_csv', methods=['POST'])
+def convert_csv():
+    file = request.files['files']
+
+    df = pd.read_excel(file)
+
+    response = Response(
+        df.to_csv(),
+        mimetype='text/csv',
+        headers={
+            'Content-Disposition': 'attachment: filename=result.csv'
+        }
+    )
+    return response
+
+@app.route('/convert_csv_two', methods=['POST'])
+def convert_csv_two():
+    file = request.files['file']
+
+    df = pd.read_excel
+
+    if os.path.exists('downloads'):
+        os.makedirs('downloads')
+
+    filename = f'{uuid.uuid4()}.csv'
+    df.to_csv(os.path.join('downloads', filename))
+
+    return render_template('download.html', filename=filename)
+
+@app.route('/download')
+def download(filename):
+    return send_from_directory('downloads', filename, download_name='result.csv')
 
 
 
