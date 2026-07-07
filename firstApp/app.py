@@ -48,6 +48,14 @@ def get_cookie():
     cookie_value = request.cookies['cookie_name']
     return render_template('index.html', message=f'Cookie Value: {cookie_value}')
 
+@app.route('/remove_cookie')
+def remove_cookie():
+    response = make_response(render_template('index.html', message='Cookie Removed.'))
+    response.set_cookie('cookie_name', expires=0)
+    return response
+
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
+
+
 
