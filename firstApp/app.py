@@ -1,4 +1,4 @@
-from flask import Flask, request, render_template, session, make_response, Request
+from flask import Flask, request, render_template, session, make_response, Request, flash
 app = Flask(__name__, template_folder='templates', 
             static_folder='static', 
             static_url_path='/'
@@ -54,8 +54,25 @@ def remove_cookie():
     response.set_cookie('cookie_name', expires=0)
     return response
 
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if request.method == 'GET':
+        return render_template('login.html')
+    elif request.method == 'POST':
+        username = request.form.get('username')
+        password = request.form.get('password')
+        if username == 'Marko' and password == '12345':
+            flash('Successful Login')
+            return render_template('index.html', message='')
+        else:
+            flash('Login Failed')
+            return render_template('index.html', message='')
+
+    # return render_template('login.html')
+
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
 
 
 
+# continue at 01:52
