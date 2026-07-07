@@ -1,18 +1,16 @@
-from flask import Flask
-from flask_sqlalchemy import SQLAlchemy
-from flask_migrate import Migrate
+# ============  Models is what we want to be in the database  ============
+from app import db
 
-db = SQLAlchemy()
+class Person(db.Model):
+    __tablename__ = 'people'
 
-def create_app():
-    app = Flask(__name__, template_folder='templates')
-    app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///./testdb.db'
+    # Defining the fields
+    pid = db.Column(db.Integer, primary_keys=True)
+    name = db.Column(db.Text, nullable=False)
+    age = db.Column(db.Integer)
+    job = db.Column(db.Text)
 
-    db.init_app(app)
-
-    # imports later on
-
-    migrate = Migrate(app, db) 
-
-    return app
-
+    def __repr__(self):
+        return f'Person with name {self.name} and age {self.age}'
+    
+    
