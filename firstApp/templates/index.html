@@ -5,12 +5,13 @@
 
     <h1>Hello World</h1>
 
-    <img src="/img/bald.jpg" alt="Text">
     <p class="special">Hello Royal</p>
+    <p>{{ message }}</p>
 
-    <script src="/js/hello.js">
+    <a href="{{ url_for('set_data')}}">Set Session Data</a> <br>
+    <a href="{{ url_for('get_data')}}">Get Session Data</a>
 
-    </script>
+
 
 {% endblock %}
 

@@ -1,16 +1,34 @@
-from flask import Flask, request, render_template, Response, send_from_directory, jsonify
-
+from flask import Flask, request, render_template, session
 app = Flask(__name__, template_folder='templates', 
             static_folder='static', 
             static_url_path='/'
         )
-
+app.secret_key = 'SOME KEY'
 
 @app.route('/')
 def index():
-    return render_template('index.html')
-    
+    return render_template('index.html', message='Index')
 
+@app.route('/set_data')
+def set_data():
+    session['name'] = 'Marko'
+    session['other'] = 'Tizih'
+    return render_template('index.html', message='Session data set.')
+
+@app.route('/get_data')
+def get_data():
+    
+    # Incase the session is/was deleted in local storage
+    if 'name' in session.keys() and 'other' in session.keys():
+        name = session['name']
+        other = session['other']
+        return render_template('index.html', 
+                    message=f'Name: {name}, Other: {other}'
+                )
+    else:
+        return render_template('index.html', 
+                    message='No session Found'
+                )
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
