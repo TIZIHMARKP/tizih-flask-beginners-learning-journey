@@ -1,4 +1,4 @@
-from flask import Flask, request, render_template, session
+from flask import Flask, request, render_template, session, make_response, Request
 app = Flask(__name__, template_folder='templates', 
             static_folder='static', 
             static_url_path='/'
@@ -33,7 +33,20 @@ def get_data():
 @app.route('/clear_session')
 def clear_session():
     session.clear()
+    # if you wanna clear individual sessions
+    # session.pop('name')
     return render_template('index.html', message='Session cleared')
+
+@app.route('/set_cookie')
+def set_cookie():
+    response = make_response(render_template('index.html', message='Cookie set.'))
+    response.set_cookie('cookie_name', 'cookie_value')
+    return response
+
+@app.route('/get_cookie')
+def get_cookie():
+    cookie_value = request.cookies['cookie_name']
+    return render_template('index.html', message=f'Cookie Value: {cookie_value}')
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
