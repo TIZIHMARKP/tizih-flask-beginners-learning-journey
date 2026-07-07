@@ -29,6 +29,11 @@ def get_data():
         return render_template('index.html', 
                     message='No session Found'
                 )
+    
+@app.route('/clear_session')
+def clear_session():
+    session.clear()
+    return render_template('index.html', message='Session cleared')
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
