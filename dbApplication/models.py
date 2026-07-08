@@ -5,7 +5,7 @@ class Person(db.Model):
     __tablename__ = 'people'
 
     # Defining the fields
-    pid = db.Column(db.Integer, primary_keys=True)
+    pid = db.Column(db.Integer, primary_key=True)
     name = db.Column(db.Text, nullable=False)
     age = db.Column(db.Integer)
     job = db.Column(db.Text)
@@ -13,4 +13,4 @@ class Person(db.Model):
     def __repr__(self):
         return f'Person with name {self.name} and age {self.age}'
     
-    
+
