@@ -34,10 +34,10 @@ def register_routes(app, db):
 
     @app.route('/details/<pid>')
     def details(pid):
-        person = Person.query.filter(Person.pid == pid).filter()
-        return render_template('details.html', person=person)
+        person = Person.query.filter(Person.pid == pid).first()
+        return render_template('detail.html', person=person)
     
-    
+
 
 
     
