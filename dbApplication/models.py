@@ -11,6 +11,6 @@ class Person(db.Model):
     job = db.Column(db.Text)
 
     def __repr__(self):
-        return f'Person with name {self.name} and age {self.age}'
+        return f'Person with name {self.name}, job {self.job} and age {self.age}'
     
 

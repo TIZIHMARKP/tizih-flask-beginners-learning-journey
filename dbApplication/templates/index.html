@@ -10,6 +10,7 @@
         {% endfor %}
     </ul>
 
+    <!-- Adding new person in Db -->
     <h3>New Person</h3>
     <form action="{{ url_for('index') }}" method="POST">
         <input type="text" name="name" placeholder="Name" required="required"> <br>
