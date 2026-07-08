@@ -5,13 +5,16 @@ from models import Person, User
 
 def register_routes(app, db, bcrypt):
 
-    @app.route('/', methods=['GET', 'POST'])
+    @app.route('/')
     def index():
-        if current_user.is_authenticated:
-            return str(current_user.username)
-        else:
-            return 'You are not logged in'
-        # return str(current_user.username)
+        return render_template('index.html')
+    
+    @app.route('/signup', methods=['GET', 'POST'])
+    def Signup():
+        if request.method == 'GET':
+            return render_template('signup.html')
+        elif request.method == 'POST':
+            pass
     
     @app.route('/login/<uid>', methods=['GET', 'POST'])
     def login(uid):
