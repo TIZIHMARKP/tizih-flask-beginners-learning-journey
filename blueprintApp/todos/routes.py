@@ -8,8 +8,11 @@ todos = Blueprint('todos', __name__, template_folder='templates')
 
 @todos.route('/')
 def index():
+
     todos = Todo.query.all()
-    return ""
+    return render_template('todos/index.html', todos=todos)
+
+
 
 
 
