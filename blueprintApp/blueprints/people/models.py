@@ -11,7 +11,7 @@ class Person(db.Model):
 
 
     def __repr__(self):
-        return f"<PERSON {self.title}, Age: {self.age}>"
+        return f"<PERSON {self.name}, Age: {self.age}>"
     
     def get_id(self):
         return self.pid
