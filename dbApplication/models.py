@@ -1,5 +1,5 @@
 # ============  Models is what we want to be in the database  ============
-from app import db
+from blueprintApp.app import db
 from flask_login import UserMixin
 
 
