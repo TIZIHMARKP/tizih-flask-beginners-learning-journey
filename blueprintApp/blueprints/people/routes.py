@@ -1,8 +1,8 @@
 from flask import request, render_template, redirect, url_for, Blueprint
 
 from blueprintApp.app import db
-# from blueprintApp.blueprints.todos.models import Todo
-from people.models import Person
+from blueprintApp.blueprints.people.models import Person
+# from people.models import Person
 
 people = Blueprint('people', __name__, template_folder='templates')
 

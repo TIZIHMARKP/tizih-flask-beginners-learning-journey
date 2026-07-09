@@ -13,13 +13,9 @@ def create_app():
     db.init_app(app)
 
     # Importing and registering all blueprints
-    # from blueprintApp.blueprints.todos.routes import todos
-    # from blueprintApp.blueprints.people.routes import people
-    # from blueprintApp.blueprints.core.routes import core
-    from todos.routes import todos
-    from people.routes import people
-    from core.routes import core
-
+    from blueprintApp.blueprints.todos.routes import todos
+    from blueprintApp.blueprints.people.routes import people
+    from blueprintApp.blueprints.core.routes import core
 
 
     app.register_blueprint(core, url_prefix='/')
