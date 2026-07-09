@@ -34,7 +34,7 @@ def register_routes(app, db, bcrypt):
             username = request.form.get('username')
             password = request.form.get('password')
 
-            hashed_password = bcrypt.generate_password_hash(password)
+            # hashed_password = bcrypt.generate_password_hash(password)
 
             user = User.query.filter(User.username == username).first()
 
@@ -45,9 +45,12 @@ def register_routes(app, db, bcrypt):
                 return 'Failed'
     
     @app.route('/logout')
-    def logout(uid):
+    def logout():
         logout_user()
         return redirect(url_for('index'))
 
 
-    
+    @app.route('/secret')
+    @login_required
+    def secret():
+        return 'My Secret Message'
