@@ -30,7 +30,7 @@ def create():
         db.session.add(person)
         db.session.commit()
 
-        return redirect(url_for('person.index'))
+        return redirect(url_for('people.index'))
     
 
 

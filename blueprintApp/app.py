@@ -14,7 +14,13 @@ def create_app():
 
     # Importing and registering blueprints
     # from blueprintApp.blueprints.todos.routes import todos
+    # from blueprintApp.blueprints.people.routes import people
     from todos.routes import todos
+    from people.routes import people
+
+
+    app.register_blueprint(todos, url_prefix='/todos')
+    app.register_blueprint(people, url_prefix='/people')
 
 
     migrate = Migrate(app, db)
