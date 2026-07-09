@@ -12,6 +12,10 @@ def create_app():
 
     db.init_app(app)
 
+    # Importing and registering blueprints
+    # from blueprintApp.blueprints.todos.routes import todos
+    from todos.routes import todos
+
 
     migrate = Migrate(app, db)
 
