@@ -1,25 +1,13 @@
 
-<div align="center">
-  <img src="https://flask.palletsprojects.com/en/stable/_static/flask-vertical.png" alt="Flask" width="200">
-</div>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pallets/flask/refs/heads/stable/docs/_static/flask-horizontal.svg" alt="Flask" width="200">
-</p>
-
-<p align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flask/flask-original-wordmark.svg" alt="Flask" width="200">
-</p>
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Flask_logo.svg/460px-Flask_logo.svg.png" alt="Flask" width="200">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" alt="Flask" width="200">
 </p>
 
 # Flask Learning Journey - My Complete Tutorial Project
 
 Welcome to my Flask learning repository! This project documents my journey through a comprehensive Flask tutorial where I built multiple web beginners applications from scratch. I started from setting up virtual environments to implementing authentication and working with databases, I've covered the essential building blocks of Flask development.
 
-## About This Project Repo
+## About This Project Repo 
 
 This repository contains all the code I wrote while following a complete Flask tutorial series. The main project demonstrates:
 
