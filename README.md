@@ -79,12 +79,15 @@ Learning about blueprints transformed how I structure my Flask applications. I c
 Here are some screenshots from the application:
 
 ![Hello World](screenshots/helloWorld.png)
-*The main landing page with navigation to different features*
+*My first flask landing page of Hello world*
 
-![User Registration](screenshots/register.png)
-*User registration form with validation*
+![Session Data](screenshots/sessionData.png)
+*Learning how to set & get session data*
 
-![Todo Dashboard](screenshots/todos.png)
+![User Creation](screenshots/createUser.png)
+*Creating user into the database from template file*
+
+![User Creation](screenshots/.png)
 *Todo list with create, read, update, and delete functionality*
 
 ![Protected Page](screenshots/secret.png)
