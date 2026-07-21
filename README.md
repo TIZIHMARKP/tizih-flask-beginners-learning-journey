@@ -88,10 +88,13 @@ Here are some screenshots from the application:
 *Creating user into the database from template file*
 
 ![SQLAlchemy Database signup](screenshots/dataBaseSignUP.png) 
-*Users signup and login in database SQLAlchemy*
+*Users signup and login in database SQLAlchemy* 
 
-![Protected Page](screenshots/secret.png)
-*Protected route that only authenticated users can access*
+![Flask Migrations](screenshots/flaskMigrate.png)
+*Running Migrations in Flask*
+
+![Learning from Errors](screenshots/errors-ginger.png)
+*Learning from Errors and mistakes, thereby gaining experience*
 
 ## Technologies Used
 
