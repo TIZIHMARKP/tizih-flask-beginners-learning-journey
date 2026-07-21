@@ -15,11 +15,11 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Flask_logo.svg/460px-Flask_logo.svg.png" alt="Flask" width="200">
 </p>
 
-# Flask Learning Journey - Complete Tutorial Project
+# Flask Learning Journey - My Complete Tutorial Project
 
-Welcome to my Flask learning repository! This project documents my journey through a comprehensive Flask tutorial where I built multiple web applications from scratch. From setting up virtual environments to implementing authentication and working with databases, I've covered the essential building blocks of Flask development.
+Welcome to my Flask learning repository! This project documents my journey through a comprehensive Flask tutorial where I built multiple web beginners applications from scratch. I started from setting up virtual environments to implementing authentication and working with databases, I've covered the essential building blocks of Flask development.
 
-## About This Project
+## About This Project Repo
 
 This repository contains all the code I wrote while following a complete Flask tutorial series. The main project demonstrates:
 
@@ -78,7 +78,7 @@ Learning about blueprints transformed how I structure my Flask applications. I c
 
 Here are some screenshots from the application:
 
-![Home Page](screenshots/home.png)
+![Hello World](screenshots/home.png)
 *The main landing page with navigation to different features*
 
 ![User Registration](screenshots/register.png)
@@ -98,7 +98,6 @@ Here are some screenshots from the application:
 - **Flask-Bcrypt**: Password hashing
 - **SQLite**: Development database
 - **Jinja2**: Template engine
-- **Bootstrap**: CSS framework for responsive design
 - **HTML/CSS/JavaScript**: Front-end technologies
 
 ## Project Structure
@@ -124,7 +123,7 @@ If you want to run this project locally:
 
 ## Key Takeaways
 
-This tutorial taught me the fundamentals of web development with Flask. Beyond just syntax and functions, I learned:
+This tutorial taught me the fundamentals of Backend web development with Flask. Beyond just syntax and functions, I learned:
 
 - How to structure real-world Flask applications
 - Best practices for user authentication and security
@@ -134,7 +133,7 @@ This tutorial taught me the fundamentals of web development with Flask. Beyond j
 
 ## Acknowledgments
 
-I completed this tutorial on YouTube and documented my learning journey here. The hands-on practice with real projects helped me understand Flask deeply and gave me confidence to build my own applications.
+I completed this tutorial on YouTube (Neuralink Channel) and documented my learning journey here. The hands-on practice with real projects helped me understand Flask deeply and gave me confidence to build my own applications.
 
 ## Future Improvements
 
@@ -148,3 +147,5 @@ Now that I have this foundation, I plan to:
 ---
 
 *This project represents my learning journey with Flask. Feel free to explore the code and reach out with any questions!*
+
+*Tizih Mark-PrinceWill || Mark-Prince || PrinceWill || Prince Mark. Today 22nd Jully 2026*
