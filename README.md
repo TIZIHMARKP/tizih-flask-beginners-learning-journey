@@ -1,6 +1,6 @@
-<!-- Include this at the top of your README.md to add the Flask icon -->
+
 <p align="center">
-  <img src="https://flask.palletsprojects.com/en/stable/_static/flask-vertical.png" alt="Flask" width="200">
+  <img src="https://raw.githubusercontent.com/pallets/flask/main/artwork/flask-logo.png" alt="Flask" width="200">
 </p>
 
 # Flask Learning Journey - Complete Tutorial Project
