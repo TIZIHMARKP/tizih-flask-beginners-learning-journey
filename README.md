@@ -1,6 +1,18 @@
 
+<div align="center">
+  <img src="https://flask.palletsprojects.com/en/stable/_static/flask-vertical.png" alt="Flask" width="200">
+</div>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pallets/flask/main/artwork/flask-logo.png" alt="Flask" width="200">
+  <img src="https://raw.githubusercontent.com/pallets/flask/refs/heads/stable/docs/_static/flask-horizontal.svg" alt="Flask" width="200">
+</p>
+
+<p align="center">
+  <img src="https://github.com/devicons/devicon/blob/master/icons/flask/flask-original-wordmark.svg" alt="Flask" width="200">
+</p>
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Flask_logo.svg/460px-Flask_logo.svg.png" alt="Flask" width="200">
 </p>
 
 # Flask Learning Journey - Complete Tutorial Project
