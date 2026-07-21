@@ -87,8 +87,8 @@ Here are some screenshots from the application:
 ![User Creation](screenshots/createUser.png)
 *Creating user into the database from template file*
 
-![User Creation](screenshots/.png)
-*Todo list with create, read, update, and delete functionality*
+![SQLAlchemy Database signup](screenshots/dataBaseSignUP.png) 
+*Users signup and login in database SQLAlchemy*
 
 ![Protected Page](screenshots/secret.png)
 *Protected route that only authenticated users can access*
