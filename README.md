@@ -78,7 +78,7 @@ Learning about blueprints transformed how I structure my Flask applications. I c
 
 Here are some screenshots from the application:
 
-![Hello World](screenshots/home.png)
+![Hello World](screenshots/helloWorld.png)
 *The main landing page with navigation to different features*
 
 ![User Registration](screenshots/register.png)
