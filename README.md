@@ -3,7 +3,7 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flask_logo.svg" alt="Flask" width="200">
 </p>
 
-# Flask Learning Journey - My Complete Tutorial Project
+# Flask Learning Journey - My Complete Tutorial Learning Project
 
 Welcome to my Flask learning repository! This project documents my journey through a comprehensive Flask tutorial where I built multiple web beginners applications from scratch. I started from setting up virtual environments to implementing authentication and working with databases, I've covered the essential building blocks of Flask development.
 
